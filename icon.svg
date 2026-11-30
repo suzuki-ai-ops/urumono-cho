@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 売るもの帳アイコン：tools/make-icons.js の PNG と同じ絵柄（青地・白い家ライン＋白い値札） -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a58e6"/>
+      <stop offset="1" stop-color="#1234b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff" stroke-width="30.7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="87,266 256,113 425,266"/>
+    <polyline points="138,241 138,404 374,404 374,241"/>
+  </g>
+  <g transform="translate(256 320) rotate(-30)">
+    <polygon points="-69.1,0 -31.7,-29.7 60.4,-29.7 60.4,29.7 -31.7,29.7" fill="#fff" stroke="#fff" stroke-width="18.4" stroke-linejoin="round"/>
+    <circle cx="-29.7" cy="0" r="10.75" fill="#1f45d0"/>
+  </g>
+</svg>
